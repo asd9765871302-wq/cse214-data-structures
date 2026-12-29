@@ -1,0 +1,15 @@
+bin/
+out/
+build/
+*.class
+*.obj
+*.zip
+*.jar
+*.log
+.metadata/
+.settings/
+.project
+.classpath
+.idea/
+.vscode/
+.DS_Store

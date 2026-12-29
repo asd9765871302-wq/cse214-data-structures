@@ -1,0 +1,60 @@
+root                                     
+Root Node                                 
+Which subject do you have problems?      
+root 3                                      
+1                                           
+Data Structure                           
+What is the problem?                        
+2                                           
+English                                    
+What is the problem?                       
+3                                          
+Physics                                 
+What is the problem?                        
+1 3                                         
+1-1                                         
+Don't understand the theories.                               
+Do you have PPT?                      
+1-2
+Programs can't execute.
+Modify according to the errors reported.
+1-3
+Programs can execute but without results.
+Judge the causes and modify.
+1-1 3
+1-1-1
+Yes, but I didn't see it.
+Browse the PPT as soon as possible.
+1-1-2
+No, I didn't know there was a PPT.
+Find your teacher to get it.
+1-1-3
+Yes, but I didn't understand it.
+Ask your teacher and friends to solve your problems.
+2 3
+2-1
+Reading test.
+Can you understand the article?
+2-2
+Writing test.
+Recite more model essays.
+2-3
+Speaking text.
+Practice your pronunciation.
+2-1 3
+2-1-1
+Yes, but I can't choose the right answer.
+Underline the positioning sentences.
+2-1-2
+I can't understand the article.
+Practice more in grammar.
+2-1-3
+Yes, but I can't finish it in fixed time.
+Practice more.
+3 2                                      
+3-1
+I can't follow my teacher.
+Preview the knowledge.
+3-2
+I don't know the keypoints.
+Ask your teacher or friends.
